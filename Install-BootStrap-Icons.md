@@ -5,6 +5,7 @@ Command Line:
   `
 
 Add in angular.json file ref to bootstrap-icons.css:
+
   `
             "styles": [
                 ....      
@@ -12,6 +13,7 @@ Add in angular.json file ref to bootstrap-icons.css:
             ],
    `
 Add icon in template, like:
+
    `
             <i class="bi bi-star-fill"></i>
    `
