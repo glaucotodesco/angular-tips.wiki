@@ -8,7 +8,7 @@ Add in angular.json file ref to bootstrap-icons.css:
 
   `
             "styles": [
-                ....      
+                ...,     
                "node_modules/bootstrap-icons/font/bootstrap-icons.css"
             ],
   `
