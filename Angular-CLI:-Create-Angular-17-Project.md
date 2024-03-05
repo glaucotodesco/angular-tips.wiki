@@ -1,6 +1,7 @@
 1. Open GitBash Terminal:
 
 2. Create new project:
+
  ` 
     ng new <project_name> --no-standalone   
  `
