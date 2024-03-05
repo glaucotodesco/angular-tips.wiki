@@ -11,7 +11,8 @@ Add in angular.json file ref to bootstrap-icons.css:
                 ....      
                "node_modules/bootstrap-icons/font/bootstrap-icons.css"
             ],
-   `
+  `
+
 Add icon in template, like:
 
    `
