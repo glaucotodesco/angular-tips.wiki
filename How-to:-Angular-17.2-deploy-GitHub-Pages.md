@@ -13,10 +13,14 @@ to
 `   "outputPath": {
                 "base": "docs",
                 "browser": ""
-              },`
+              },
+`
 
 3. In GitBash build the project:
-`ng build  --base-href /repo_name/`
+
+`
+ng build  --base-href /repo_name/
+`
 Obs: change repo_name to your repository name. Keep both /
 
 4. In GitHub configure pages options of your repository to:
