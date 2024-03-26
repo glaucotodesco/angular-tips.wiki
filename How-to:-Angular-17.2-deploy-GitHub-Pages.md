@@ -21,13 +21,14 @@ to
 `
 ng build  --base-href /repo_name/
 `
+
 Obs: change repo_name to your repository name. Keep both /
 
 4. In GitHub configure pages options of your repository to:
     branch: main
     folder: docs
 
-5. commit and push your repo
+5. Commit and push your repository
 
 6. In GitHub of your repository look at Actions Item Menu.
    All Green, ok! 
